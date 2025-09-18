@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /imgs/
+Allow: /uploads/
+Allow: /
+
+Sitemap: https://www.webn.in/sitemap.xml
